@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+apps/portal/dist/
+apps/json-for-you/.next/
+apps/json-for-you/out/
+
+# Cloudflare / Wrangler local state
+.wrangler/
+
+# TypeScript incremental state
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
